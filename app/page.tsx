@@ -208,9 +208,14 @@ export default function Home() {
 
         <div className="mt-10 overflow-x-auto rounded bg-slate-950 p-4 text-left text-sm text-green-400">
           {
-            '<script src="https://app.agentreadyapp.io/agentready.js" async></script>'
+            '<script src="https://app.agentreadyapp.io/agentready.js" data-domain-key="YOUR_DOMAIN_KEY" async></script>'
           }
         </div>
+
+        <p className="mt-3 text-sm text-slate-500">
+          Your personal snippet, with your key filled in, is in your dashboard
+          after signup.
+        </p>
       </section>
 
       {/* CTA */}
